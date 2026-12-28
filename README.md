@@ -132,5 +132,8 @@ Building this project helped me practise and understand several important web de
 - Styling layouts with CSS.
 - Understanding JavaScript basics.
 
+## 🔗 Live Demo
+[Bloom Calendar kholo](https://arohirajput.github.io/bloom-Calendar/)
+
 ## 👩🏻‍💻 Author
 [Arohi Rajput](https://github.com/Arohirajput)
