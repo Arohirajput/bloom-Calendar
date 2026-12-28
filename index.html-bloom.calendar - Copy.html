@@ -1,0 +1,62 @@
+<! DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom Calendar | Smart Planner</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Bloom Calendar</h1>
+            <p>Plan your days, bloom your life!</p>
+        </header>
+
+        <main class = "container">
+            <section class ="calendar-section>
+                <div class="calendar">
+                    <div class="calendar-header">
+                        <button id="prev-month">&#8249;</button>
+                        <h2 id="month-year"></h2>
+                        <button id="next-month">&#8250;</button>
+                    </div>
+                    <table id="calendar-table">
+                        <thead>
+                            <div class="calendar-weekdays">
+                                <th>Sun</th>
+                                <th>Mon</th>
+                                <th>Tue</th>
+                                <th>Wed</th>
+                                <th>Thu</th>
+                                <th>Fri</th>
+                                <th>Sat</th>
+                            </div>
+                        
+                        <div id="calendarDays" class="calendar-days"></div>
+                        </section>
+
+                        <section class="Planner-section">
+                            <h2>My daily Planner</h2>
+                            <p id="selected-date">Select a date</p>
+                            <form id="taskForm">
+                            <input
+                             type="text" 
+                             id="task-input"
+                            placeholder="Add a task">
+                            required
+                            >
+
+                            <button type="submit">Add Task</button>
+                            </form>
+
+                            <u1 id="task-list"></u1>
+                        </section>
+        </main>
+            
+        <footer>
+            <p>Made with ❤️ 2027 Bloom Calendar. All rights reserved.</p>
+        </footer>
+
+    <script src="script.js"></script>
+    </body>
+    </html>
