@@ -1,13 +1,13 @@
-const monthYear = document.getElementById("monthYear");
+const monthYear = document.getElementById("month-Year");
 const calendarDays = document.getElementById("calendarDays");
 
-const prevMonth = document.getElementById("prevMonth");
-const nextMonth = document.getElementById("nextMonth");
+const prevMonth = document.getElementById("prev-Month");
+const nextMonth = document.getElementById("next-Month");
 
-const selectedDateText = document.getElementById("selectedDate");
+const selectedDateText = document.getElementById("selected-Date");
 const taskForm = document.getElementById("taskForm");
-const taskInput = document.getElementById("taskInput");
-const taskList = document.getElementById("taskList");
+const taskInput = document.getElementById("task-Input");
+const taskList = document.getElementById("task-List");
 
 let currentDate = new Date();
 let selectedDate = new Date();
